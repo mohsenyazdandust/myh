@@ -1,6 +1,6 @@
 // Cloudflare Worker
 
-const WORKER_URL = "myworker.workers.dev";
+const WORKER_URL = "myh.m-yazdandust1403.workers.dev";
 
 const DEFAULT_UPSTREAM_TIMEOUT_MS = 25000;
 
